@@ -11,3 +11,6 @@
     * ~2 weeks
 * Profile code and create write-up
     * ~1 weeks
+
+### Reference Materials ###
+[Git Visual Cheetsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
