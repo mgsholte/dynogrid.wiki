@@ -12,7 +12,5 @@ call pusher
 write output  
 }  
   
-Assignments:  
-Scott: pusher  
-Joel: output visualization  
-Mark and Max: main(), setup(), laser
+
+
