@@ -13,4 +13,4 @@ Joel:
 Max:  
 - init_grid()  
 - init_particles()  
-  
+- laser()
